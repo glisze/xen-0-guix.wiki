@@ -1,1 +1,2 @@
 + [[https://github.com/glisze/xen-0-guix][Virtualisation and GNU Guix]]
++ [[https://github.com/glisze/xen-0-guix/tree/development/t/03/README.org][For example: a Xen Domu bootloader]]
