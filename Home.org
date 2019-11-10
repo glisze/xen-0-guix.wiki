@@ -1,2 +1,3 @@
-* Welcome, here! -*- mode: org; -*-
+# Xen and GNU Guix (c) 2019 Gunter Liszewski -*- mode: org; -*-
+* Welcome, here!
  This shares my experiences with virtualisation and the GNU operating system.
