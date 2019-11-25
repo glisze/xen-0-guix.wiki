@@ -2,3 +2,4 @@
 + [[https://github.com/glisze/xen-0-guix/tree/development/t/03/README.org][For example: a Xen Domu bootloader]]
 + [[https://github.com/glisze/xen-0-guix/tree/development/t/20/README.org][For example: a busybox system]]
 + [[https://github.com/glisze/xen-0-guix/tree/development/t/21/README.org][For example: making the minimal ramdisk]]
++ [[https://github.com/glisze/xen-0-guix/tree/development/t/53/README.org][For example: linux for this, here]]
