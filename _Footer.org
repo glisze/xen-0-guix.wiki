@@ -4,3 +4,4 @@
 + [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/21/README.org][For example: making the minimal ramdisk]]
 + [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/53/README.org][For example: linux for this, here]]
 + [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/54/README.org][For example: in store, linux and more]]
++ [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/23/README.org][For example: an early system environment]]
