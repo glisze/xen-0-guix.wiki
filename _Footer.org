@@ -5,4 +5,4 @@
 + [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/53/README.org][For example: linux for this, here]]
 + [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/54/README.org][For example: in store, linux and more]]
 + [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/23/README.org][For example: an early system environment]]
-+ [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/here/gnu/packages/dvb-0.scm][For example: a GNU Guix package module for ~w_scan2~]]
++ [[https://github.com/glisze/xen-0-guix/blob/master/here/gnu/packages/dvb-0.scm][For example: package module for w-scan2]]
