@@ -6,3 +6,4 @@
 + [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/54/README.org][For example: in store, linux and more]]
 + [[https://github.com/glisze/xen-0-guix/tree/feature/0002/xen-0-guix/t/23/README.org][For example: an early system environment]]
 + [[https://github.com/glisze/xen-0-guix/blob/master/here/gnu/packages/dvb-0.scm][For example: package module for w-scan2]]
++ [[https://github.com/glisze/xen-0-guix/tree/feature/0003/xen-0-gnumach/t/60/README.org][For example: GNU Mach within Xen]]
